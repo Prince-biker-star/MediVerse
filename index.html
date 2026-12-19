@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sign in to MediVerse, your healthcare AI companion."
+    />
+    <meta name="theme-color" content="#f5faf8" />
+    <title>Welcome to MediVerse</title>
+    <link rel="icon" type="image/png" href="assets/mediverse-logo.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js?v=20261219c" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#" aria-label="MediVerse home">
+          <img
+            class="brand-logo"
+            src="assets/mediverse-logo.png"
+            alt="MediVerse Healthcare AI"
+          />
+        </a>
+        <p class="header-note">Your health, connected.</p>
+      </header>
+
+      <main class="main-content">
+        <section class="welcome-card" aria-labelledby="welcome-title">
+          <div class="card-heading">
+            <span class="eyebrow">WELCOME TO MEDIVERSE</span>
+            <h1 id="welcome-title">Your wellbeing starts here.</h1>
+            <p class="intro">
+              Sign in to continue to your personal healthcare space.
+            </p>
+          </div>
+
+          <form id="auth-form" class="auth-form">
+            <fieldset class="role-field" id="role-field">
+              <legend>Select account type</legend>
+              <div class="role-options">
+                <label class="role-option">
+                  <input type="radio" name="role" value="doctor" required />
+                  <span>Doctor</span>
+                </label>
+                <label class="role-option">
+                  <input type="radio" name="role" value="patient" required />
+                  <span>Patient</span>
+                </label>
+                <label class="role-option">
+                  <input type="radio" name="role" value="staff" required />
+                  <span>Staff</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="field" id="name-field" hidden>
+              <label for="full-name">Full Name of Patient</label>
+              <input
+                id="full-name"
+                name="name"
+                type="text"
+                autocomplete="name"
+                placeholder="Your name"
+              />
+            </div>
+
+            <div class="field">
+              <label for="email">Email address</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <div class="label-row">
+                <label for="password">Password</label>
+                <button class="text-button" id="forgot-password" type="button">
+                  Forgot password?
+                </button>
+              </div>
+              <div class="password-input">
+                <input
+                  id="password"
+                  name="password"
+                  type="password"
+                  autocomplete="current-password"
+                  placeholder="Enter your password"
+                  minlength="8"
+                  required
+                />
+                <button
+                  class="password-toggle"
+                  id="password-toggle"
+                  type="button"
+                  aria-label="Show password"
+                  aria-pressed="false"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z"
+                    />
+                    <circle cx="12" cy="12" r="2.5" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="field" id="confirm-field" hidden>
+              <label for="confirm-password">Confirm password</label>
+              <input
+                id="confirm-password"
+                name="confirm-password"
+                type="password"
+                autocomplete="new-password"
+                placeholder="Enter your password again"
+              />
+            </div>
+
+            <button class="primary-button" id="submit-button" type="submit">
+              Sign in
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M4 10h11m-4-4 4 4-4 4" />
+              </svg>
+            </button>
+          </form>
+
+          <div class="secondary-actions">
+            <p class="account-prompt" id="account-prompt">
+              New to MediVerse?
+              <button class="text-button" id="mode-toggle" type="button">
+                Create an account
+              </button>
+            </p>
+          </div>
+
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+
+          <p class="privacy-note">
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <rect x="4" y="8.5" width="12" height="9" rx="2" />
+              <path d="M6.5 8.5V6a3.5 3.5 0 0 1 7 0v2.5" />
+            </svg>
+            Your health information deserves care and privacy.
+          </p>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="app-links" aria-label="Mobile apps">
+          <a
+            class="google-play-badge"
+            href="https://play.google.com/store/apps"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="assets/google-play-badge.png" alt="Get it on Google Play" />
+          </a>
+          <a
+            class="app-store-badge"
+            href="https://apps.apple.com/in/iphone/apps"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="assets/app-store-badge.png" alt="Download on the App Store" />
+          </a>
+        </div>
+        <p class="copyright">© 2026 MediVerse Healthcare AI</p>
+      </footer>
+    </div>
+
+    <aside class="assistant" id="assistant">
+      <div class="assistant-panel" id="assistant-panel" hidden>
+        <div class="assistant-heading">
+          <span class="assistant-avatar" aria-hidden="true">M</span>
+          <div>
+            <strong>MediVerse Assistant</strong>
+            <span>Your health companion</span>
+          </div>
+          <button
+            class="assistant-close"
+            id="assistant-close"
+            type="button"
+            aria-label="Close assistant"
+          >
+            &times;
+          </button>
+        </div>
+        <p class="assistant-welcome">
+          Hi there! I’m here to help you find your way around MediVerse.
+        </p>
+        <p class="assistant-disclaimer">
+          This preview assistant doesn’t provide medical advice.
+        </p>
+        <form class="assistant-form" id="assistant-form">
+          <label class="sr-only" for="assistant-input">Ask the assistant</label>
+          <input
+            id="assistant-input"
+            type="text"
+            placeholder="Type a message..."
+            autocomplete="off"
+          />
+          <button type="submit" aria-label="Send message">
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <path d="M3 10h13m-5-5 5 5-5 5" />
+            </svg>
+          </button>
+        </form>
+      </div>
+      <button
+        class="assistant-launcher"
+        id="assistant-launcher"
+        type="button"
+        aria-label="Open MediVerse assistant"
+        aria-expanded="false"
+        aria-controls="assistant-panel"
+      >
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M12 17.5h24a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5h-3l-5 4v-4H12a5 5 0 0 1-5-5v-10a5 5 0 0 1 5-5Z" />
+          <path d="M17 27v-3m14 3v-3M18 32c3 2 9 2 12 0M18 10h12a4 4 0 0 1 4 4v3H14v-3a4 4 0 0 1 4-4Z" />
+          <path d="M24 12v4m-2-2h4" />
+        </svg>
+      </button>
+    </aside>
+  </body>
+</html>

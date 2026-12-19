@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Patient Page - MediVerse</title>
+    <link rel="stylesheet" href="styles.css?v=20261219d" />
+    <script src="role-pages.js" defer></script>
+  </head>
+  <body class="role-page">
+    <main class="role-shell patient-shell">
+      <header class="role-title">Patient Page</header>
+      <a class="back-button" href="index.html">back</a>
+      <div class="role-content patient-content">
+        <section class="welcome-copy">
+          <p>MediVerse,</p>
+          <p>Welcome Back</p>
+          <p>Hello, PatientName</p>
+          <p>Your Health, our Priority</p>
+        </section>
+        <div class="patient-logo">
+          <img src="assets/mediverse-logo.png" alt="MediVerse" />
+        </div>
+      </div>
+
+      <label class="patient-search">
+        <span>How can i help you today ?</span>
+        <input id="patient-query" type="text" placeholder="Ask about appointments, records, or health" />
+      </label>
+
+      <section class="patient-actions" aria-label="Patient services">
+        <button type="button" data-action="Appointment booking opened">Book Appointment</button>
+        <button type="button" data-action="Medical records opened">Medical Records</button>
+        <button type="button" data-action="Your AI health assistant is ready">Your AI health Assistant</button>
+        <button type="button" data-action="Medicines opened">My Medicines</button>
+      </section>
+      <p class="page-status" id="page-status" role="status" aria-live="polite"></p>
+    </main>
+  </body>
+</html>

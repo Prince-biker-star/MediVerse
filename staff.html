@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Staff Dashboard - MediVerse</title>
+    <link rel="stylesheet" href="styles.css?v=20261219d" />
+    <script src="role-pages.js" defer></script>
+  </head>
+  <body class="role-page">
+    <main class="role-shell staff-shell">
+      <header class="role-title">Staff Dashboard</header>
+      <a class="back-button" href="index.html">back</a>
+      <button class="admin-button" type="button" data-action="Admin login opened">Admin Login</button>
+      <section class="staff-intro welcome-copy">
+        <p>MediBuddy</p>
+        <p>Staff Portal,</p>
+        <p>Good Morning Staff,</p>
+      </section>
+      <h2 class="overview-title">Hospital Overview</h2>
+      <section class="staff-actions" aria-label="Hospital staff services">
+        <button type="button" data-action="Receptionist tools opened">hospital receptionist</button>
+        <button type="button" data-action="Pharmacy tools opened">hospital pharmacist</button>
+        <button type="button" data-action="Laboratory tools opened">hospital lab technician</button>
+      </section>
+      <p class="page-status" id="page-status" role="status" aria-live="polite"></p>
+    </main>
+  </body>
+</html>

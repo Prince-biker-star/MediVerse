@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Doctor Dashboard - MediVerse</title>
+    <link rel="stylesheet" href="styles.css?v=20261219d" />
+    <script src="role-pages.js" defer></script>
+  </head>
+  <body class="role-page">
+    <main class="role-shell doctor-shell">
+      <header class="role-title">Doctor Dashboard</header>
+      <a class="back-button" href="index.html">back</a>
+      <div class="doctor-content">
+        <section class="welcome-copy">
+          <p>MediVerse,</p>
+          <p>Doctor Portal,</p>
+          <p>Good Morning, Dr. Name</p>
+          <p>Here is your patient overview for today.</p>
+        </section>
+        <section class="dashboard-cards" aria-label="Doctor overview">
+          <button type="button" data-action="12 appointments are scheduled today">
+            <strong>12</strong>
+            <span>Appointments today</span>
+          </button>
+          <button type="button" data-action="5 visits have been completed today">
+            <strong>05</strong>
+            <span>Completed Visit today</span>
+          </button>
+          <button type="button" data-action="8 total patients are on today's list">
+            <strong>08</strong>
+            <span>Total Patient today</span>
+          </button>
+        </section>
+      </div>
+      <p class="page-status" id="page-status" role="status" aria-live="polite"></p>
+    </main>
+  </body>
+</html>
